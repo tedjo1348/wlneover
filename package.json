@@ -1,0 +1,14 @@
+{
+  "name": "waline-neon-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo build step not required"
+  },
+  "dependencies": {
+    "@waline/vercel": "^1.6.0",
+    "@neondatabase/serverless": "^0.9.0"
+  }
+}
